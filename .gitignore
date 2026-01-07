@@ -1,0 +1,94 @@
+# =========================
+# Build results
+# =========================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# =========================
+# Visual Studio files
+# =========================
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# =========================
+# Rider / JetBrains
+# =========================
+.idea/
+*.sln.iml
+
+# =========================
+# .NET Core / ASP.NET
+# =========================
+appsettings.Development.json
+appsettings.Local.json
+
+# =========================
+# NuGet
+# =========================
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+# Uncomment if using packages.config
+# packages/
+
+# =========================
+# Test results
+# =========================
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# =========================
+# Publish output
+# =========================
+publish/
+wwwroot/lib/
+
+# =========================
+# OS generated files
+# =========================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# =========================
+# Secrets
+# =========================
+secrets.json
+*.pfx
+*.snk
+
+# =========================
+# Logs and temp files
+# =========================
+*.log
+*.tmp
+*.bak
+*.swp
+
+# =========================
+# Entity Framework
+# =========================
+Migrations/*.cs
+!Migrations/*ContextModelSnapshot.cs
+
+# =========================
+# Azure
+# =========================
+.azure/
